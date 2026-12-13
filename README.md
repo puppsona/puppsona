@@ -13,7 +13,11 @@
 <p align="center" >
 
 
-<img width="417" height="518" alt="image" src="https://github.com/user-attachments/assets/babbdd6e-d9d4-4b9b-b3ae-8ce095c5d265" />
+<img width="481" height="380" alt="rrgkdgl (1)" src="https://github.com/user-attachments/assets/0ad453a1-b5eb-4221-8e7b-613c45c17b21" />
+
+
+
+
 
 
 
