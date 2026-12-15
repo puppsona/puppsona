@@ -4,7 +4,7 @@
 
 
 <p align="center">  
-  <a href="https://github.com/AdiosT0reador">my cute main acc </a>  
+  <a href="https://github.com/P1NKIEPROMI2E">my cute main acc </a>  
 
 
 <br>
